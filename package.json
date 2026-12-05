@@ -58,7 +58,7 @@
     "chromafi": "^2.1.0",
     "colors": "^1.4.0",
     "cosmiconfig": "^6.0.0",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.0.0",
     "ignore": "^5.1.8",
     "js-yaml": "^3.14.0",
     "koa": "^2.13.0",
